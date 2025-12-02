@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Quiz Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+<div class="home" id="home">
+    <div class="home-box">
+        <h1 class="glow-title">⚡ Neon Quiz Challenge</h1>
+        <p class="subtitle">Test your brain with amazing questions!</p>
+        <button class="start-btn" id="start-btn">Start Quiz</button>
+    </div>
+</div>
+
+
+<div class="quiz hidden" id="quiz">
+    <div class="quiz-box glass">
+
+        <h1 class="quiz-title">⚡ Neon Quiz</h1>
+
+        
+        <div class="progress">
+            <div id="progress-bar"></div>
+        </div>
+
+        
+        <h2 class="question-text" id="question">Question text</h2>
+
+        
+        <div id="options" class="options"></div>
+
+        
+        <div class="bottom">
+            <span id="count">1 / 5</span>
+            <button id="next-btn" class="next-btn">Next</button>
+        </div>
+
+        
+        <div id="result" class="result hidden">
+            <h2>🎉 Quiz Over!</h2>
+            <p>Your Score:</p>
+            <h1 id="score">0 / 5</h1>
+            <button onclick="restartQuiz()" class="restart-btn">Restart</button>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

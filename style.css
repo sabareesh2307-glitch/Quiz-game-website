@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top, #0a0f1f, #000);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(250, 51, 51);
+}
+
+
+.home {
+    text-align: center;
+}
+
+.home-box {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #ebf1f155;
+    backdrop-filter: blur(10px);
+}
+
+.glow-title {
+    font-size: 50px;
+    color: #00eaff;
+    text-shadow: 0 0 20px #00eaff, 0 0 40px #00eaff;
+}
+
+.subtitle {
+    margin-top: 10px;
+    font-size: 18px;
+    opacity: 0.8;
+}
+
+.start-btn {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 18px;
+    background: #50cdf0;
+    color: rgb(14, 13, 13);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.start-btn:hover {
+    background: #f70a0afc;
+}
+
+
+.quiz-box {
+    width: 500px;
+    padding: 30px;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.07);
+    box-shadow: 0 0 40px #00eaff55;
+    backdrop-filter: blur(12px);
+}
+
+
+.progress {
+    width: 100%;
+    height: 10px;
+    background: #1a1a1a;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+#progress-bar {
+    height: 100%;
+    width: 0%;
+    background: #00eaff;
+    transition: 0.4s;
+}
+
+
+.question-text {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+
+.options button {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    font-size: 16px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    transition: 0.3s;
+}
+
+.options button:hover {
+    background: #00eaff33;
+}
+
+.correct {
+    background: #00c853 !important;
+}
+
+.wrong {
+    background: #d32f2f !important;
+}
+
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.next-btn {
+    padding: 10px 20px;
+    background: #00eaff;
+    border: none;
+    color: black;
+    font-weight: bold;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.hidden {
+    display: none !important;
+}
+
+
+.result h1 {
+    font-size: 40px;
+    margin: 10px 0;
+}
+
+.restart-btn {
+    padding: 10px 22px;
+    margin-top: 15px;
+    font-size: 18px;
+    background: #00eaff;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+}
